@@ -1,6 +1,6 @@
 {
   "snapshot": {
-    "generatedAt": "2026-11-30T19:05:37.331Z",
+    "generatedAt": "2026-12-07T19:11:11.549Z",
     "source": "GitHub API",
     "live": true
   },
@@ -24,7 +24,7 @@
         "stars": 1,
         "forks": 1,
         "watchers": 1,
-        "openIssues": 2,
+        "openIssues": 3,
         "license": "MIT",
         "language": "Shell",
         "topics": [
@@ -35,7 +35,7 @@
           "local-first",
           "act"
         ],
-        "lastPush": "2026-11-01",
+        "lastPush": "2026-12-01",
         "evidence": "https://github.com/omeiza-workspace/ci-kit/blob/main/docs/EVIDENCE.md",
         "site": "https://omeiza-workspace.github.io/ci-kit/"
       },
